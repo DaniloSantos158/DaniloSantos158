@@ -21,4 +21,4 @@ Welcome to my GitHub profile! I'm a passionate software developer, always explor
 ---
 
 ## 📊 GitHub Stats
-![Danilo Santos's GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)
+![Danilo Santos's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DaniloSantos158&show_icons=true&theme=radical)
